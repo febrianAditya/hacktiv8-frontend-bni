@@ -1,0 +1,10 @@
+{
+  "name": "bni-s1-hands-on-lab-1-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-runner.js"
+  }
+}
